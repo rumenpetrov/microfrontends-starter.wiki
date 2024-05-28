@@ -28,6 +28,7 @@
 * Every embedded app has access to the full viewport of the host
 * Every embedded app could communicate with other parts of the application using
   * Native JS custom events
+  * Nanostores
   * Signals
   * Observables / Subjects (rxjs)
   * Any other pub/sub event emitter system
