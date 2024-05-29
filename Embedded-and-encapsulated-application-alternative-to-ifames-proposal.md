@@ -24,7 +24,7 @@
   * E.g. component library, shared utility functions, API helpers, auth logic and so on...
 * Host application supports loading different library versions for different embedded applications
 * Every embedded app is encapsulated with a Shadow DOM in order not to have style conflicts
-* Every embedded app has access to the host routing
+* Every embedded app has access to the host routing (they share the server and client-side routing)
 * Every embedded app has access to the full viewport of the host
 * Every embedded app could communicate with other parts of the application using
   * Native JS custom events
@@ -40,3 +40,4 @@
 * Teams which value having control over the deployment of their own embedded app
 * Teams which prefer to structure their backend using microservice architecture
 * Projects which benefit from having some of their pages or parts of the pages be static (better performance and SEO) and other being dynamic
+* Project which benefit from exposing specific functionality from their application as widget or web component (editor, map, player), not the whole application (iframe is better for this)
